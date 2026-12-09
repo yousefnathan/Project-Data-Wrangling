@@ -1,0 +1,52 @@
+holiday_date,holiday_name,arabic_name,holiday_type,hijri_rule,matched_city_days,matched_calendar
+2023-01-07,Christmas Day,عيد الميلاد المجيد,fixed,,5,True
+2023-01-25,Revolution Day 2011 National Police Day,عيد ثورة 25 يناير عيد الشرطة,fixed,,5,True
+2023-04-17,Sham El Nessim (Spring Festival),شم النسيم,movable_coptic,Monday after Orthodox Easter,5,True
+2023-04-21,Eid al-Fitr (Day 1),عيد الفطر المبارك,movable_hijri,1/10 AH (1444),5,True
+2023-04-22,Eid al-Fitr (Day 2),عيد الفطر المبارك,movable_hijri,2/10 AH (1444),5,True
+2023-04-23,Eid al-Fitr (Day 3),عيد الفطر المبارك,movable_hijri,3/10 AH (1444),5,True
+2023-04-25,Sinai Liberation Day,عيد تحرير سيناء,fixed,,5,True
+2023-05-01,Labour Day,عيد العمال,fixed,,5,True
+2023-06-28,Eid al-Adha (Day 1),عيد الأضحى المبارك,movable_hijri,10/12 AH (1444),5,True
+2023-06-29,Eid al-Adha (Day 2),عيد الأضحى المبارك,movable_hijri,11/12 AH (1444),5,True
+2023-06-30,30 June Day,عيد ثورة 30 يونيو,fixed,,5,True
+2023-06-30,Eid al-Adha (Day 3),عيد الأضحى المبارك,movable_hijri,12/12 AH (1444),5,True
+2023-07-01,Eid al-Adha (Day 4),عيد الأضحى المبارك,movable_hijri,13/12 AH (1444),5,True
+2023-07-19,Islamic New Year,عيد رأس السنة الهجرية,movable_hijri,1/1 AH (1445),5,True
+2023-07-23,Revolution Day,عيد ثورة 23 يوليو,fixed,,5,True
+2023-09-27,Prophet Muhammad's Birthday,المولد النبوي الشريف,movable_hijri,12/3 AH (1445),5,True
+2023-10-06,Armed Forces Day,عيد القوات المسلحة,fixed,,5,True
+2024-01-07,Christmas Day,عيد الميلاد المجيد,fixed,,5,True
+2024-01-25,Revolution Day 2011 National Police Day,عيد ثورة 25 يناير عيد الشرطة,fixed,,5,True
+2024-04-10,Eid al-Fitr (Day 1),عيد الفطر المبارك,movable_hijri,1/10 AH (1445),5,True
+2024-04-11,Eid al-Fitr (Day 2),عيد الفطر المبارك,movable_hijri,2/10 AH (1445),5,True
+2024-04-12,Eid al-Fitr (Day 3),عيد الفطر المبارك,movable_hijri,3/10 AH (1445),5,True
+2024-04-25,Sinai Liberation Day,عيد تحرير سيناء,fixed,,5,True
+2024-05-01,Labour Day,عيد العمال,fixed,,5,True
+2024-05-06,Sham El Nessim (Spring Festival),شم النسيم,movable_coptic,Monday after Orthodox Easter,5,True
+2024-06-16,Eid al-Adha (Day 1),عيد الأضحى المبارك,movable_hijri,10/12 AH (1445),5,True
+2024-06-17,Eid al-Adha (Day 2),عيد الأضحى المبارك,movable_hijri,11/12 AH (1445),5,True
+2024-06-18,Eid al-Adha (Day 3),عيد الأضحى المبارك,movable_hijri,12/12 AH (1445),5,True
+2024-06-19,Eid al-Adha (Day 4),عيد الأضحى المبارك,movable_hijri,13/12 AH (1445),5,True
+2024-06-30,30 June Day,عيد ثورة 30 يونيو,fixed,,5,True
+2024-07-07,Islamic New Year,عيد رأس السنة الهجرية,movable_hijri,1/1 AH (1446),5,True
+2024-07-23,Revolution Day,عيد ثورة 23 يوليو,fixed,,5,True
+2024-09-15,Prophet Muhammad's Birthday,المولد النبوي الشريف,movable_hijri,12/3 AH (1446),5,True
+2024-10-06,Armed Forces Day,عيد القوات المسلحة,fixed,,5,True
+2025-01-07,Christmas Day,عيد الميلاد المجيد,fixed,,5,True
+2025-01-25,Revolution Day 2011 National Police Day,عيد ثورة 25 يناير عيد الشرطة,fixed,,5,True
+2025-03-30,Eid al-Fitr (Day 1),عيد الفطر المبارك,movable_hijri,1/10 AH (1446),5,True
+2025-03-31,Eid al-Fitr (Day 2),عيد الفطر المبارك,movable_hijri,2/10 AH (1446),5,True
+2025-04-01,Eid al-Fitr (Day 3),عيد الفطر المبارك,movable_hijri,3/10 AH (1446),5,True
+2025-04-21,Sham El Nessim (Spring Festival),شم النسيم,movable_coptic,Monday after Orthodox Easter,5,True
+2025-04-25,Sinai Liberation Day,عيد تحرير سيناء,fixed,,5,True
+2025-05-01,Labour Day,عيد العمال,fixed,,5,True
+2025-06-06,Eid al-Adha (Day 1),عيد الأضحى المبارك,movable_hijri,10/12 AH (1446),5,True
+2025-06-07,Eid al-Adha (Day 2),عيد الأضحى المبارك,movable_hijri,11/12 AH (1446),5,True
+2025-06-08,Eid al-Adha (Day 3),عيد الأضحى المبارك,movable_hijri,12/12 AH (1446),5,True
+2025-06-09,Eid al-Adha (Day 4),عيد الأضحى المبارك,movable_hijri,13/12 AH (1446),5,True
+2025-06-26,Islamic New Year,عيد رأس السنة الهجرية,movable_hijri,1/1 AH (1447),5,True
+2025-06-30,30 June Day,عيد ثورة 30 يونيو,fixed,,5,True
+2025-07-23,Revolution Day,عيد ثورة 23 يوليو,fixed,,5,True
+2025-09-04,Prophet Muhammad's Birthday,المولد النبوي الشريف,movable_hijri,12/3 AH (1447),5,True
+2025-10-06,Armed Forces Day,عيد القوات المسلحة,fixed,,5,True
