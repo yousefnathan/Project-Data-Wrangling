@@ -1,0 +1,71 @@
+project:
+  team_id: "team_25"
+  slug: "egypt_calendar"
+  title: "Project 25 — Egypt Calendar, Holidays & Prayer Times"
+
+scope:
+  country_code: "EG"
+  top_n_cities: 5
+  years: [2023, 2024, 2025]
+  target_timezone: "Africa/Cairo"
+  output_timezone: "UTC"
+
+paths:
+  raw_dir: "data/raw"
+  interim_dir: "data/interim"
+  rejected_dir: "data/rejected"
+  final_dir: "data/final"
+  manifest_path: "data/raw/MANIFEST.csv"
+  reports_dir: "reports"
+  figures_dir: "reports/figures"
+  log_file: "logs/pipeline.log"
+
+sources:
+  geonames:
+    url: "https://download.geonames.org/export/dump/EG.zip"
+    zip_filename: "geonames_EG.zip"
+    txt_filename: "geonames_EG.txt"
+    # Official GeoNames 19-column schema from readme.txt
+    columns:
+      - "geonameid"
+      - "name"
+      - "asciiname"
+      - "alternatenames"
+      - "latitude"
+      - "longitude"
+      - "feature_class"
+      - "feature_code"
+      - "country_code"
+      - "cc2"
+      - "admin1_code"
+      - "admin2_code"
+      - "admin3_code"
+      - "admin4_code"
+      - "population"
+      - "elevation"
+      - "dem"
+      - "timezone"
+      - "modification_date"
+
+  aladhan:
+    calendar_url_template: "https://api.aladhan.com/v1/calendar/{year}/{month}"
+    hijri_to_gregorian_url_template: "https://api.aladhan.com/v1/hToGCalendar/{hijri_month}/{hijri_year}"
+    method: 5  # Egyptian General Authority of Survey
+    cache_dir: "data/raw/aladhan_cache"
+
+  wikipedia:
+    url: "https://en.wikipedia.org/wiki/Public_holidays_in_Egypt"
+    robots_url: "https://en.wikipedia.org/robots.txt"
+    cache_file: "data/raw/wikipedia_holidays.html"
+
+http:
+  user_agent: "HNU-DataWrangling-Team25/1.0"
+  contact_email: ""  # Set a real team contact email (or TEAM25_CONTACT_EMAIL env var) before live scraping
+  timeout_seconds: 20
+  max_retries: 3
+  backoff_seconds: 2.0
+  request_delay_seconds: 1.1
+
+cleaning:
+  fuzzy_match_threshold: 0.85
+  expected_days_total: 1096  # 2023 (365) + 2024 (366) + 2025 (365)
