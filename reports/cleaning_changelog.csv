@@ -1,0 +1,8 @@
+step,source,column,rule,rows_affected,before_example,after_example
+3.1a,geonames,"feature_class,population,asciiname","Reconcile all 35030 EG.txt records: select top 5 populated places (feature_class=='P', deduplicated asciiname), route 35025 valid out-of-scope records to geonames_scope_excluded.csv, and route 0 invalid records to geonames_rejected.csv",35030,35030 raw EG.txt records,5 selected + 35025 scope_excluded + 0 rejected
+3.1b,geonames,arabic_name,Extract Arabic city name from alternatenames via Unicode Arabic regex,5,"Al Qahirah,Al Qāhirah,CAI,Caire,Cairo,Cairu,Cairus,Caïro,El ...",القاهرة
+3.2a,aladhan,gregorian_date,Parse DD-MM-YYYY and standardize to ISO YYYY-MM-DD,5480,01-01-2023,2023-01-01
+3.2b,aladhan,"Fajr..Isha,raw_tz_label",Extract bracketed timezone label into raw_tz_label and strip \s*\([^)]*\) from prayer times,5480,05:18 (EET),05:18 (raw_tz_label=EET)
+3.2c,aladhan,"(city_id,gregorian_date)",Deduplicate and validate calendar dates & prayer times; route failures to aladhan_rejected.csv,0,5480 raw rows,5480 clean + 0 rejected
+3.3a,wikipedia,"English name,Date,Description",Strip Wikipedia footnote markers \[[^\]]+\] and normalize whitespace,12,Revolution Day 2011 [ 2 ] National Police Day,Revolution Day 2011 National Police Day
+3.3b,wikipedia,holiday_date,Expand 7 fixed + 5 movable Wikipedia rows across 2023-2025 (offline Orthodox Easter + AlAdhan Hijri lookup),51,12 raw table rows (e.g. '1-3 Shawwal'),51 resolved dates + 0 rejected

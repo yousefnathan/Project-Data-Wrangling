@@ -1,0 +1,11 @@
+domain,source_a,candidate_a,source_b,candidate_b,similarity_score,threshold,decision,resolution_note
+city_name,GeoNames,Cairo,AlAdhan_cache,cairo,1.0,0.85,match,Deterministic slug match to city_id=360630
+city_name,GeoNames,Alexandria,AlAdhan_cache,alexandria,1.0,0.85,match,Deterministic slug match to city_id=361058
+city_name,GeoNames,Giza,AlAdhan_cache,giza,1.0,0.85,match,Deterministic slug match to city_id=360995
+city_name,GeoNames,Shubra al Khaymah,AlAdhan_cache,shubra al khaymah,1.0,0.85,match,Deterministic slug match to city_id=349076
+city_name,GeoNames,Port Said,AlAdhan_cache,port said,1.0,0.85,match,Deterministic slug match to city_id=358619
+holiday_name,Wikipedia,Sham El Nessim (Spring Festival),AlAdhan_hijri_holidays,Urs of Imam Shamil al-Daghestani (ق),0.3871,0.85,reject,Coptic movable holiday; resolved deterministically via Meeus Orthodox Easter + 1 day
+holiday_name,Wikipedia,Islamic New Year,AlAdhan_hijri_holidays,Lailat-ul-Qadr,0.4667,0.85,reject,Not labeled in AlAdhan holidays list; resolved deterministically via Hijri rule 1 Muharram
+holiday_name,Wikipedia,Prophet Muhammad's Birthday,AlAdhan_hijri_holidays,Urs of Muhammad Bāqi Billāh  ق,0.5926,0.85,review,Lexical mismatch (English vs Arabic transliteration); resolved via Hijri rule 12 Rabi' al-Awwal
+holiday_name,Wikipedia,Eid al-Fitr,AlAdhan_hijri_holidays,Eid-ul-Fitr,0.9091,0.85,match,Auto-matched above threshold; resolved via AlAdhan Hijri calendar dates
+holiday_name,Wikipedia,Eid al-Adha,AlAdhan_hijri_holidays,Eid-ul-Adha,0.9091,0.85,match,Auto-matched above threshold; resolved via AlAdhan Hijri calendar dates
