@@ -1,0 +1,52 @@
+holiday_date,holiday_name,arabic_name,holiday_type,raw_date_text,hijri_rule,description
+2023-01-07,Christmas Day,عيد الميلاد المجيد,fixed,January 7,,"Celebrates the birth of Jesus Christ , according to the Coptic calendar (29 Koiak ) (It could be classified as movable, as it traditionally follows the Julian rather than the Gregorian calendar)"
+2023-01-25,Revolution Day 2011 National Police Day,عيد ثورة 25 يناير عيد الشرطة,fixed,January 25,,"Celebrates the day of the beginning of the Egyptian revolution of 2011 , protesting the 29-year rule of Hosni Mubarak . Celebrates the anniversary of Police officers' resistance against the British Army in 1952 during the final months of the Kingdom of Egypt ."
+2023-04-17,Sham El Nessim (Spring Festival),شم النسيم,movable_coptic,April or May,Monday after Orthodox Easter,The Monday following Orthodox Easter
+2023-04-21,Eid al-Fitr (Day 1),عيد الفطر المبارك,movable_hijri,1–3 Shawwal,1/10 AH (1444),"Breaking of the fast of Ramadan , for three days (1-3 Shawwal )"
+2023-04-22,Eid al-Fitr (Day 2),عيد الفطر المبارك,movable_hijri,1–3 Shawwal,2/10 AH (1444),"Breaking of the fast of Ramadan , for three days (1-3 Shawwal )"
+2023-04-23,Eid al-Fitr (Day 3),عيد الفطر المبارك,movable_hijri,1–3 Shawwal,3/10 AH (1444),"Breaking of the fast of Ramadan , for three days (1-3 Shawwal )"
+2023-04-25,Sinai Liberation Day,عيد تحرير سيناء,fixed,April 25,,Celebrates the final withdrawal of all Israeli military forces from the Sinai Peninsula in 1982.
+2023-05-01,Labour Day,عيد العمال,fixed,May 1,,
+2023-06-28,Eid al-Adha (Day 1),عيد الأضحى المبارك,movable_hijri,10–13 Zul-Higga,10/12 AH (1444),"End of the Hajj and commemoration of the Sacrifice of Abraham , for four days (10-13 Dhu al-Hijjah )"
+2023-06-29,Eid al-Adha (Day 2),عيد الأضحى المبارك,movable_hijri,10–13 Zul-Higga,11/12 AH (1444),"End of the Hajj and commemoration of the Sacrifice of Abraham , for four days (10-13 Dhu al-Hijjah )"
+2023-06-30,30 June Day,عيد ثورة 30 يونيو,fixed,June 30,,"Observes the June 2013 Egyptian protests , which saw President Mohamed Morsi deposed by the military a few days later."
+2023-06-30,Eid al-Adha (Day 3),عيد الأضحى المبارك,movable_hijri,10–13 Zul-Higga,12/12 AH (1444),"End of the Hajj and commemoration of the Sacrifice of Abraham , for four days (10-13 Dhu al-Hijjah )"
+2023-07-01,Eid al-Adha (Day 4),عيد الأضحى المبارك,movable_hijri,10–13 Zul-Higga,13/12 AH (1444),"End of the Hajj and commemoration of the Sacrifice of Abraham , for four days (10-13 Dhu al-Hijjah )"
+2023-07-19,Islamic New Year,عيد رأس السنة الهجرية,movable_hijri,1 Muharram,1/1 AH (1445),The first day of the year based on the lunar Islamic calendar (1 Muharram )
+2023-07-23,Revolution Day,عيد ثورة 23 يوليو,fixed,July 23,,Celebrates the Egyptian Revolution of 1952 which led to the declaration of the modern republic of Egypt. This is considered the National Day of Egypt.
+2023-09-27,Prophet Muhammad's Birthday,المولد النبوي الشريف,movable_hijri,12 Rabi' al-Awwal,12/3 AH (1445),"The birthday of Muhammad , according to the Sunni account (12 Rabi al-Awwal )"
+2023-10-06,Armed Forces Day,عيد القوات المسلحة,fixed,October 6,,"Celebrates Egypt's military forces. The date is based on Egypt and Syria's invasion of Israel in the Yom Kippur War , which eventually led to the return of the Sinai Peninsula from Israeli occupation back to Egyptian sovereignty."
+2024-01-07,Christmas Day,عيد الميلاد المجيد,fixed,January 7,,"Celebrates the birth of Jesus Christ , according to the Coptic calendar (29 Koiak ) (It could be classified as movable, as it traditionally follows the Julian rather than the Gregorian calendar)"
+2024-01-25,Revolution Day 2011 National Police Day,عيد ثورة 25 يناير عيد الشرطة,fixed,January 25,,"Celebrates the day of the beginning of the Egyptian revolution of 2011 , protesting the 29-year rule of Hosni Mubarak . Celebrates the anniversary of Police officers' resistance against the British Army in 1952 during the final months of the Kingdom of Egypt ."
+2024-04-10,Eid al-Fitr (Day 1),عيد الفطر المبارك,movable_hijri,1–3 Shawwal,1/10 AH (1445),"Breaking of the fast of Ramadan , for three days (1-3 Shawwal )"
+2024-04-11,Eid al-Fitr (Day 2),عيد الفطر المبارك,movable_hijri,1–3 Shawwal,2/10 AH (1445),"Breaking of the fast of Ramadan , for three days (1-3 Shawwal )"
+2024-04-12,Eid al-Fitr (Day 3),عيد الفطر المبارك,movable_hijri,1–3 Shawwal,3/10 AH (1445),"Breaking of the fast of Ramadan , for three days (1-3 Shawwal )"
+2024-04-25,Sinai Liberation Day,عيد تحرير سيناء,fixed,April 25,,Celebrates the final withdrawal of all Israeli military forces from the Sinai Peninsula in 1982.
+2024-05-01,Labour Day,عيد العمال,fixed,May 1,,
+2024-05-06,Sham El Nessim (Spring Festival),شم النسيم,movable_coptic,April or May,Monday after Orthodox Easter,The Monday following Orthodox Easter
+2024-06-16,Eid al-Adha (Day 1),عيد الأضحى المبارك,movable_hijri,10–13 Zul-Higga,10/12 AH (1445),"End of the Hajj and commemoration of the Sacrifice of Abraham , for four days (10-13 Dhu al-Hijjah )"
+2024-06-17,Eid al-Adha (Day 2),عيد الأضحى المبارك,movable_hijri,10–13 Zul-Higga,11/12 AH (1445),"End of the Hajj and commemoration of the Sacrifice of Abraham , for four days (10-13 Dhu al-Hijjah )"
+2024-06-18,Eid al-Adha (Day 3),عيد الأضحى المبارك,movable_hijri,10–13 Zul-Higga,12/12 AH (1445),"End of the Hajj and commemoration of the Sacrifice of Abraham , for four days (10-13 Dhu al-Hijjah )"
+2024-06-19,Eid al-Adha (Day 4),عيد الأضحى المبارك,movable_hijri,10–13 Zul-Higga,13/12 AH (1445),"End of the Hajj and commemoration of the Sacrifice of Abraham , for four days (10-13 Dhu al-Hijjah )"
+2024-06-30,30 June Day,عيد ثورة 30 يونيو,fixed,June 30,,"Observes the June 2013 Egyptian protests , which saw President Mohamed Morsi deposed by the military a few days later."
+2024-07-07,Islamic New Year,عيد رأس السنة الهجرية,movable_hijri,1 Muharram,1/1 AH (1446),The first day of the year based on the lunar Islamic calendar (1 Muharram )
+2024-07-23,Revolution Day,عيد ثورة 23 يوليو,fixed,July 23,,Celebrates the Egyptian Revolution of 1952 which led to the declaration of the modern republic of Egypt. This is considered the National Day of Egypt.
+2024-09-15,Prophet Muhammad's Birthday,المولد النبوي الشريف,movable_hijri,12 Rabi' al-Awwal,12/3 AH (1446),"The birthday of Muhammad , according to the Sunni account (12 Rabi al-Awwal )"
+2024-10-06,Armed Forces Day,عيد القوات المسلحة,fixed,October 6,,"Celebrates Egypt's military forces. The date is based on Egypt and Syria's invasion of Israel in the Yom Kippur War , which eventually led to the return of the Sinai Peninsula from Israeli occupation back to Egyptian sovereignty."
+2025-01-07,Christmas Day,عيد الميلاد المجيد,fixed,January 7,,"Celebrates the birth of Jesus Christ , according to the Coptic calendar (29 Koiak ) (It could be classified as movable, as it traditionally follows the Julian rather than the Gregorian calendar)"
+2025-01-25,Revolution Day 2011 National Police Day,عيد ثورة 25 يناير عيد الشرطة,fixed,January 25,,"Celebrates the day of the beginning of the Egyptian revolution of 2011 , protesting the 29-year rule of Hosni Mubarak . Celebrates the anniversary of Police officers' resistance against the British Army in 1952 during the final months of the Kingdom of Egypt ."
+2025-03-30,Eid al-Fitr (Day 1),عيد الفطر المبارك,movable_hijri,1–3 Shawwal,1/10 AH (1446),"Breaking of the fast of Ramadan , for three days (1-3 Shawwal )"
+2025-03-31,Eid al-Fitr (Day 2),عيد الفطر المبارك,movable_hijri,1–3 Shawwal,2/10 AH (1446),"Breaking of the fast of Ramadan , for three days (1-3 Shawwal )"
+2025-04-01,Eid al-Fitr (Day 3),عيد الفطر المبارك,movable_hijri,1–3 Shawwal,3/10 AH (1446),"Breaking of the fast of Ramadan , for three days (1-3 Shawwal )"
+2025-04-21,Sham El Nessim (Spring Festival),شم النسيم,movable_coptic,April or May,Monday after Orthodox Easter,The Monday following Orthodox Easter
+2025-04-25,Sinai Liberation Day,عيد تحرير سيناء,fixed,April 25,,Celebrates the final withdrawal of all Israeli military forces from the Sinai Peninsula in 1982.
+2025-05-01,Labour Day,عيد العمال,fixed,May 1,,
+2025-06-06,Eid al-Adha (Day 1),عيد الأضحى المبارك,movable_hijri,10–13 Zul-Higga,10/12 AH (1446),"End of the Hajj and commemoration of the Sacrifice of Abraham , for four days (10-13 Dhu al-Hijjah )"
+2025-06-07,Eid al-Adha (Day 2),عيد الأضحى المبارك,movable_hijri,10–13 Zul-Higga,11/12 AH (1446),"End of the Hajj and commemoration of the Sacrifice of Abraham , for four days (10-13 Dhu al-Hijjah )"
+2025-06-08,Eid al-Adha (Day 3),عيد الأضحى المبارك,movable_hijri,10–13 Zul-Higga,12/12 AH (1446),"End of the Hajj and commemoration of the Sacrifice of Abraham , for four days (10-13 Dhu al-Hijjah )"
+2025-06-09,Eid al-Adha (Day 4),عيد الأضحى المبارك,movable_hijri,10–13 Zul-Higga,13/12 AH (1446),"End of the Hajj and commemoration of the Sacrifice of Abraham , for four days (10-13 Dhu al-Hijjah )"
+2025-06-26,Islamic New Year,عيد رأس السنة الهجرية,movable_hijri,1 Muharram,1/1 AH (1447),The first day of the year based on the lunar Islamic calendar (1 Muharram )
+2025-06-30,30 June Day,عيد ثورة 30 يونيو,fixed,June 30,,"Observes the June 2013 Egyptian protests , which saw President Mohamed Morsi deposed by the military a few days later."
+2025-07-23,Revolution Day,عيد ثورة 23 يوليو,fixed,July 23,,Celebrates the Egyptian Revolution of 1952 which led to the declaration of the modern republic of Egypt. This is considered the National Day of Egypt.
+2025-09-04,Prophet Muhammad's Birthday,المولد النبوي الشريف,movable_hijri,12 Rabi' al-Awwal,12/3 AH (1447),"The birthday of Muhammad , according to the Sunni account (12 Rabi al-Awwal )"
+2025-10-06,Armed Forces Day,عيد القوات المسلحة,fixed,October 6,,"Celebrates Egypt's military forces. The date is based on Egypt and Syria's invasion of Israel in the Yom Kippur War , which eventually led to the return of the Sinai Peninsula from Israeli occupation back to Egyptian sovereignty."
