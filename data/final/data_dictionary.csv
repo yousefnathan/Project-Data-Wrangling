@@ -1,0 +1,71 @@
+table,column,dtype,nullable,description,example
+daily_calendar,city_id,object,False,GeoNames unique integer identifier for the city,360630
+daily_calendar,city_name,object,False,ASCII city name from GeoNames,Cairo
+daily_calendar,gregorian_date,object,False,Gregorian calendar date (ISO YYYY-MM-DD),2023-01-01
+daily_calendar,hijri_date,object,False,Hijri calendar date from AlAdhan HJCoSA (YYYY-MM-DD),1444-06-08
+daily_calendar,hijri_day,int64,False,Hijri day of month (1-30),8
+daily_calendar,hijri_month,int64,False,Hijri month number (1-12),6
+daily_calendar,hijri_month_name,object,False,Hijri month English name,Jumādá al-ākhirah
+daily_calendar,hijri_year,int64,False,Hijri year (AH),1444
+daily_calendar,raw_tz_label,object,False,Raw timezone label extracted from AlAdhan (EET or EEST),EET
+daily_calendar,Fajr,object,False,Local Fajr prayer time in Africa/Cairo (HH:MM),05:18
+daily_calendar,Sunrise,object,False,Local Sunrise time in Africa/Cairo (HH:MM),06:51
+daily_calendar,Dhuhr,object,False,Local Dhuhr prayer time in Africa/Cairo (HH:MM),11:58
+daily_calendar,Asr,object,False,Local Asr prayer time in Africa/Cairo (HH:MM),14:47
+daily_calendar,Maghrib,object,False,Local Maghrib prayer time in Africa/Cairo (HH:MM),17:06
+daily_calendar,Isha,object,False,Local Isha prayer time in Africa/Cairo (HH:MM),18:29
+daily_calendar,Fajr_utc,object,False,Fajr timestamp in UTC (ISO-8601),2023-01-01T03:18:00Z
+daily_calendar,Fajr_utc_hhmm,object,False,Fajr time in UTC (HH:MM),03:18
+daily_calendar,Sunrise_utc,object,False,Sunrise timestamp in UTC (ISO-8601),2023-01-01T04:51:00Z
+daily_calendar,Sunrise_utc_hhmm,object,False,Sunrise time in UTC (HH:MM),04:51
+daily_calendar,Dhuhr_utc,object,False,Dhuhr timestamp in UTC (ISO-8601),2023-01-01T09:58:00Z
+daily_calendar,Dhuhr_utc_hhmm,object,False,Dhuhr time in UTC (HH:MM),09:58
+daily_calendar,Asr_utc,object,False,Asr timestamp in UTC (ISO-8601),2023-01-01T12:47:00Z
+daily_calendar,Asr_utc_hhmm,object,False,Asr time in UTC (HH:MM),12:47
+daily_calendar,Maghrib_utc,object,False,Maghrib timestamp in UTC (ISO-8601),2023-01-01T15:06:00Z
+daily_calendar,Maghrib_utc_hhmm,object,False,Maghrib time in UTC (HH:MM),15:06
+daily_calendar,Isha_utc,object,False,Isha timestamp in UTC (ISO-8601),2023-01-01T16:29:00Z
+daily_calendar,Isha_utc_hhmm,object,False,Isha time in UTC (HH:MM),16:29
+daily_calendar,weekday,object,False,Gregorian day of week name,Sunday
+daily_calendar,year,int64,False,Gregorian calendar year,2023
+daily_calendar,month,int64,False,Gregorian calendar month (1-12),1
+daily_calendar,day,int64,False,Gregorian day of month (1-31),1
+daily_calendar,is_ramadan,bool,False,Boolean flag indicating Hijri month 9 (Ramadan),False
+daily_calendar,day_length_minutes,float64,False,Daylight duration from Sunrise to Maghrib in minutes,615.0
+daily_calendar,day_length_hours,float64,False,Daylight duration from Sunrise to Maghrib in hours,10.25
+daily_calendar,arabic_name,object,False,Arabic city or holiday name,القاهرة
+daily_calendar,latitude,float64,False,City latitude in decimal degrees,30.06263
+daily_calendar,longitude,float64,False,City longitude in decimal degrees,31.24967
+daily_calendar,population,int64,False,City population from GeoNames,9606916
+daily_calendar,timezone,object,False,IANA timezone identifier (Africa/Cairo),Africa/Cairo
+daily_calendar,holiday_name,object,True,Public holiday name(s) joined by '; ' if overlapping,Christmas Day
+daily_calendar,holiday_type,object,True,"Holiday type (fixed, movable_hijri, movable_coptic)",fixed
+daily_calendar,is_holiday,bool,False,Boolean flag indicating Egyptian public holiday,False
+prayer_times_long,city_id,object,False,GeoNames unique integer identifier for the city,349076
+prayer_times_long,city_name,object,False,ASCII city name from GeoNames,Shubra al Khaymah
+prayer_times_long,gregorian_date,object,False,Gregorian calendar date (ISO YYYY-MM-DD),2023-01-01
+prayer_times_long,year,int64,False,Gregorian calendar year,2023
+prayer_times_long,month,int64,False,Gregorian calendar month (1-12),1
+prayer_times_long,day,int64,False,Gregorian day of month (1-31),1
+prayer_times_long,weekday,object,False,Gregorian day of week name,Sunday
+prayer_times_long,hijri_date,object,False,Hijri calendar date from AlAdhan HJCoSA (YYYY-MM-DD),1444-06-08
+prayer_times_long,hijri_day,int64,False,Hijri day of month (1-30),8
+prayer_times_long,hijri_month,int64,False,Hijri month number (1-12),6
+prayer_times_long,hijri_month_name,object,False,Hijri month English name,Jumādá al-ākhirah
+prayer_times_long,hijri_year,int64,False,Hijri year (AH),1444
+prayer_times_long,is_ramadan,bool,False,Boolean flag indicating Hijri month 9 (Ramadan),False
+prayer_times_long,raw_tz_label,object,False,Raw timezone label extracted from AlAdhan (EET or EEST),EET
+prayer_times_long,prayer_name,object,False,"Prayer event name (Fajr, Sunrise, Dhuhr, Asr, Maghrib, Isha)",Fajr
+prayer_times_long,prayer_order,int64,False,Chronological prayer order within the day (1-6),1
+prayer_times_long,local_time,object,False,Local prayer time in Africa/Cairo (HH:MM),05:18
+prayer_times_long,utc_datetime,object,False,Prayer timestamp in UTC (ISO-8601),2023-01-01T03:18:00Z
+prayer_times_long,utc_time,object,False,Prayer time in UTC (HH:MM),03:18
+prayer_times_long,holiday_name,object,True,Public holiday name(s) joined by '; ' if overlapping,Christmas Day
+prayer_times_long,is_holiday,bool,False,Boolean flag indicating Egyptian public holiday,False
+holiday_matching_report,holiday_date,object,False,Resolved Gregorian date of the holiday (YYYY-MM-DD),2023-01-07
+holiday_matching_report,holiday_name,object,False,Public holiday name(s) joined by '; ' if overlapping,Christmas Day
+holiday_matching_report,arabic_name,object,False,Arabic city or holiday name,عيد الميلاد المجيد
+holiday_matching_report,holiday_type,object,False,"Holiday type (fixed, movable_hijri, movable_coptic)",fixed
+holiday_matching_report,hijri_rule,object,True,Hijri or Coptic calendar rule used to resolve movable holidays,Monday after Orthodox Easter
+holiday_matching_report,matched_city_days,int64,False,Number of city-days matched in the daily calendar,5
+holiday_matching_report,matched_calendar,bool,False,Boolean flag indicating whether holiday date matched the calendar,True
